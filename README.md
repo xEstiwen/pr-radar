@@ -12,6 +12,16 @@ waiting    getsops/sops#2360 54m   success   review required    Return an error 
 
 When you contribute upstream, answers arrive by e-mail and are easy to miss. A reviewer asks for a change, CI goes red after a rebase, a merge conflict appears. `pr-radar` asks GitHub once and sorts by what you have to do.
 
+## Useful if you
+
+- send pull requests to several projects and the replies get lost among other mail
+- want to know in one look which of them is waiting for you
+- maintain a habit of following up on your open contributions
+
+## Intent
+
+`pr-radar` is read-only. It does not comment, rebase or merge anything, and it never reads review text.
+
 ## Status
 
 | Status | Meaning |
@@ -56,6 +66,10 @@ It makes a single GraphQL request per run, so it is safe to call often, and it o
 go test ./...
 golangci-lint run
 ```
+
+## Contributing
+
+Bug reports and pull requests are welcome. For anything bigger than a fix, open an issue first so we can agree on the direction. Run `go test ./...` and `golangci-lint run` before sending a change, and add a test for the behaviour you touched.
 
 ## License
 
